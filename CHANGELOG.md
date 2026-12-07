@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.10.1](https://github.com/blockaid-official/blockaid-client-node/compare/v1.10.0...v1.10.1) (2026-12-07)
+
+
+### Documentation
+
+* **token:** define V0 bundlers by pool and second (ENG-2080) ([b6789fd](https://github.com/blockaid-official/blockaid-client-node/commit/b6789fd01abb199b5d511a591eddb5bade0e99f8))
+
 ## [1.10.0](https://github.com/blockaid-official/blockaid-client-node/compare/v1.9.0...v1.10.0) (2026-11-22)
 
 
