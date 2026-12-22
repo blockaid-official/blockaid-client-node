@@ -70,8 +70,7 @@ export namespace AddressReportParams {
        * The chain name
        */
       chain:
-        | 'abstract'
-        | 'abstract-testnet'
+        | '0g'
         | 'apechain'
         | 'arbitrum'
         | 'arc'
@@ -81,6 +80,7 @@ export namespace AddressReportParams {
         | 'base-sepolia'
         | 'berachain'
         | 'bsc'
+        | 'elysium'
         | 'ethereum'
         | 'ethereum-sepolia'
         | 'flare'
@@ -109,6 +109,7 @@ export namespace AddressReportParams {
         | 'sei'
         | 'soneium'
         | 'soneium-minato'
+        | 'telcoin'
         | 'tempo'
         | 'tempo-testnet'
         | 'tron'
