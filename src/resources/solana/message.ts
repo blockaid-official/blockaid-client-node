@@ -2555,11 +2555,8 @@ export interface MessageScanParams {
   chain?:
     | 'mainnet'
     | 'testnet'
-    | 'devnet'
-    | 'eclipse_mainnet'
     | 'sonic_mainnet'
     | '5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp'
-    | 'EtWTRABZaYq6iMfeYKouRu166VU2xqa1'
     | 'EAQLJCV2mh23BsK2P9oYpV5CHVLDNHTxY';
 
   /**

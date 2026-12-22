@@ -68,10 +68,6 @@ export interface AddressReportParams {
     | 'avalanche'
     | 'base'
     | 'base-sepolia'
-    | 'lordchain'
-    | 'lordchain-testnet'
-    | 'metacade'
-    | 'metacade-testnet'
     | 'bsc'
     | 'ethereum'
     | 'optimism'
@@ -90,11 +86,8 @@ export interface AddressReportParams {
     | 'ronin'
     | 'apechain'
     | 'berachain'
-    | 'berachain-bartio'
     | 'ink'
     | 'ink-sepolia'
-    | 'abstract'
-    | 'abstract-testnet'
     | 'soneium'
     | 'unichain'
     | 'sei'
@@ -113,7 +106,6 @@ export interface AddressReportParams {
     | 'solana'
     | 'eclipse'
     | 'sonic'
-    | 'starknet'
     | 'sui'
     | 'bitcoin'
     | 'stellar'
@@ -449,7 +441,6 @@ export namespace MetadataParam {
  * The chain name
  */
 export type TokenScanSupportedChain =
-  | 'abstract'
   | 'arbitrum'
   | 'arc'
   | 'avalanche'
@@ -489,8 +480,6 @@ export type TokenScanSupportedChain =
  * The chain name
  */
 export type TransactionScanSupportedChain =
-  | 'abstract'
-  | 'abstract-testnet'
   | 'apechain'
   | 'arbitrum'
   | 'arc'
@@ -532,7 +521,6 @@ export type TransactionScanSupportedChain =
   | 'tempo-testnet'
   | 'tron'
   | 'unichain'
-  | 'worldchain'
   | 'xdc'
   | 'xlayer'
   | 'zksync'

@@ -70,8 +70,6 @@ export namespace AddressReportParams {
        * The chain name
        */
       chain:
-        | 'abstract'
-        | 'abstract-testnet'
         | 'apechain'
         | 'arbitrum'
         | 'arc'
@@ -113,7 +111,6 @@ export namespace AddressReportParams {
         | 'tempo-testnet'
         | 'tron'
         | 'unichain'
-        | 'worldchain'
         | 'xdc'
         | 'xlayer'
         | 'zksync'
