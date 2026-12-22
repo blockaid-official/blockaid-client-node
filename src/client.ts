@@ -76,6 +76,8 @@ import {
   TokenWebhookCreateResponse,
   TokenWebhookGetAllResponse,
   TokenWebhookGetResponse,
+  TokenWebhookUpdateParams,
+  TokenWebhookUpdateResponse,
   TokenWebhooks,
 } from './resources/token-webhooks';
 import { readEnv } from './internal/utils/env';
@@ -117,17 +119,6 @@ import { ExchangeProtection } from './resources/exchange-protection/exchange-pro
 import { Hedera } from './resources/hedera/hedera';
 import { Organization } from './resources/organization/organization';
 import { Solana, SolanaAccountRentFee, SolanaGasEstimation } from './resources/solana/solana';
-import {
-  Starknet,
-  StarknetErc1155Details,
-  StarknetErc1155Diff,
-  StarknetErc20Details,
-  StarknetErc20Diff,
-  StarknetErc721Details,
-  StarknetErc721Diff,
-  StarknetTransactionScanRequest,
-  StarknetTransactionScanResponse,
-} from './resources/starknet/starknet';
 import {
   Stellar,
   StellarAssetContractDetails,
@@ -924,7 +915,6 @@ export class Blockaid {
   hedera: API.Hedera = new API.Hedera(this);
   stellar: API.Stellar = new API.Stellar(this);
   bitcoin: API.Bitcoin = new API.Bitcoin(this);
-  starknet: API.Starknet = new API.Starknet(this);
   sui: API.Sui = new API.Sui(this);
   site: API.Site = new API.Site(this);
   scan: API.Scan = new API.Scan(this);
@@ -944,7 +934,6 @@ Blockaid.Solana = Solana;
 Blockaid.Hedera = Hedera;
 Blockaid.Stellar = Stellar;
 Blockaid.Bitcoin = Bitcoin;
-Blockaid.Starknet = Starknet;
 Blockaid.Sui = Sui;
 Blockaid.Site = Site;
 Blockaid.Scan = Scan;
@@ -1012,18 +1001,6 @@ export declare namespace Blockaid {
   };
 
   export {
-    Starknet as Starknet,
-    type StarknetErc1155Details as StarknetErc1155Details,
-    type StarknetErc1155Diff as StarknetErc1155Diff,
-    type StarknetErc20Details as StarknetErc20Details,
-    type StarknetErc20Diff as StarknetErc20Diff,
-    type StarknetErc721Details as StarknetErc721Details,
-    type StarknetErc721Diff as StarknetErc721Diff,
-    type StarknetTransactionScanRequest as StarknetTransactionScanRequest,
-    type StarknetTransactionScanResponse as StarknetTransactionScanResponse,
-  };
-
-  export {
     Sui as Sui,
     type SuiAssetTransferDetailsSchema as SuiAssetTransferDetailsSchema,
     type SuiGasEstimation as SuiGasEstimation,
@@ -1074,9 +1051,11 @@ export declare namespace Blockaid {
   export {
     TokenWebhooks as TokenWebhooks,
     type TokenWebhookCreateResponse as TokenWebhookCreateResponse,
+    type TokenWebhookUpdateResponse as TokenWebhookUpdateResponse,
     type TokenWebhookGetResponse as TokenWebhookGetResponse,
     type TokenWebhookGetAllResponse as TokenWebhookGetAllResponse,
     type TokenWebhookCreateParams as TokenWebhookCreateParams,
+    type TokenWebhookUpdateParams as TokenWebhookUpdateParams,
   };
 
   export {

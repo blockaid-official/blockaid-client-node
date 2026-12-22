@@ -220,30 +220,6 @@ Methods:
 - <code title="post /v0/bitcoin/transaction/report">client.bitcoin.transactionRaw.<a href="./src/resources/bitcoin/transaction-raw.ts">report</a>({ ...params }) -> TransactionRawReportResponse</code>
 - <code title="post /v0/bitcoin/transaction-raw/scan">client.bitcoin.transactionRaw.<a href="./src/resources/bitcoin/transaction-raw.ts">scan</a>({ ...params }) -> BitcoinTransactionScanResponse</code>
 
-# Starknet
-
-Types:
-
-- <code><a href="./src/resources/starknet/starknet.ts">StarknetErc1155Details</a></code>
-- <code><a href="./src/resources/starknet/starknet.ts">StarknetErc1155Diff</a></code>
-- <code><a href="./src/resources/starknet/starknet.ts">StarknetErc20Details</a></code>
-- <code><a href="./src/resources/starknet/starknet.ts">StarknetErc20Diff</a></code>
-- <code><a href="./src/resources/starknet/starknet.ts">StarknetErc721Details</a></code>
-- <code><a href="./src/resources/starknet/starknet.ts">StarknetErc721Diff</a></code>
-- <code><a href="./src/resources/starknet/starknet.ts">StarknetTransactionScanRequest</a></code>
-- <code><a href="./src/resources/starknet/starknet.ts">StarknetTransactionScanResponse</a></code>
-
-## Transaction
-
-Types:
-
-- <code><a href="./src/resources/starknet/transaction.ts">TransactionReportResponse</a></code>
-
-Methods:
-
-- <code title="post /v0/starknet/transaction/report">client.starknet.transaction.<a href="./src/resources/starknet/transaction.ts">report</a>({ ...params }) -> TransactionReportResponse</code>
-- <code title="post /v0/starknet/transaction/scan">client.starknet.transaction.<a href="./src/resources/starknet/transaction.ts">scan</a>({ ...params }) -> StarknetTransactionScanResponse</code>
-
 # Sui
 
 Types:
@@ -340,12 +316,14 @@ Methods:
 Types:
 
 - <code><a href="./src/resources/token-webhooks.ts">TokenWebhookCreateResponse</a></code>
+- <code><a href="./src/resources/token-webhooks.ts">TokenWebhookUpdateResponse</a></code>
 - <code><a href="./src/resources/token-webhooks.ts">TokenWebhookGetResponse</a></code>
 - <code><a href="./src/resources/token-webhooks.ts">TokenWebhookGetAllResponse</a></code>
 
 Methods:
 
 - <code title="post /v0/token/hooks/{chain}">client.tokenWebhooks.<a href="./src/resources/token-webhooks.ts">create</a>(chain, { ...params }) -> TokenWebhookCreateResponse</code>
+- <code title="patch /v0/token/hooks/{chain}">client.tokenWebhooks.<a href="./src/resources/token-webhooks.ts">update</a>(chain, { ...params }) -> TokenWebhookUpdateResponse</code>
 - <code title="delete /v0/token/hooks/{chain}">client.tokenWebhooks.<a href="./src/resources/token-webhooks.ts">delete</a>(chain) -> void</code>
 - <code title="get /v0/token/hooks/{chain}">client.tokenWebhooks.<a href="./src/resources/token-webhooks.ts">get</a>(chain) -> TokenWebhookGetResponse</code>
 - <code title="get /v0/token/hooks/">client.tokenWebhooks.<a href="./src/resources/token-webhooks.ts">getAll</a>() -> TokenWebhookGetAllResponse</code>

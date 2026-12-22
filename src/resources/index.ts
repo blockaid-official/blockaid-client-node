@@ -56,17 +56,6 @@ export {
 } from './site';
 export { Solana, type SolanaAccountRentFee, type SolanaGasEstimation } from './solana/solana';
 export {
-  Starknet,
-  type StarknetErc1155Details,
-  type StarknetErc1155Diff,
-  type StarknetErc20Details,
-  type StarknetErc20Diff,
-  type StarknetErc721Details,
-  type StarknetErc721Diff,
-  type StarknetTransactionScanRequest,
-  type StarknetTransactionScanResponse,
-} from './starknet/starknet';
-export {
   Stellar,
   type StellarAssetContractDetails,
   type StellarAssetTransferDetails,
@@ -119,7 +108,9 @@ export {
 export {
   TokenWebhooks,
   type TokenWebhookCreateResponse,
+  type TokenWebhookUpdateResponse,
   type TokenWebhookGetResponse,
   type TokenWebhookGetAllResponse,
   type TokenWebhookCreateParams,
+  type TokenWebhookUpdateParams,
 } from './token-webhooks';
