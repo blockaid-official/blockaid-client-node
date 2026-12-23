@@ -70,8 +70,6 @@ export namespace AddressReportParams {
        * The chain name
        */
       chain:
-        | 'abstract'
-        | 'abstract-testnet'
         | 'apechain'
         | 'arbitrum'
         | 'arc'
