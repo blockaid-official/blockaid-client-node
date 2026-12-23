@@ -454,6 +454,7 @@ export type TokenScanSupportedChain =
   | 'base-sepolia'
   | 'berachain'
   | 'bsc'
+  | 'elysium'
   | 'ethereum'
   | 'flare'
   | 'hedera'
