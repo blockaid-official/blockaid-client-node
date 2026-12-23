@@ -15,7 +15,7 @@ export class TokenWebhooks extends APIResource {
    * @example
    * ```ts
    * const tokenWebhook = await client.tokenWebhooks.create(
-   *   'abstract',
+   *   'arbitrum',
    *   {
    *     url: 'https://example.com/',
    *     filter: {
@@ -49,7 +49,7 @@ export class TokenWebhooks extends APIResource {
    * @example
    * ```ts
    * const tokenWebhook = await client.tokenWebhooks.update(
-   *   'abstract',
+   *   'arbitrum',
    *   {
    *     filter: {
    *       filter_type: 'token_address',
@@ -75,7 +75,7 @@ export class TokenWebhooks extends APIResource {
    *
    * @example
    * ```ts
-   * await client.tokenWebhooks.delete('abstract');
+   * await client.tokenWebhooks.delete('arbitrum');
    * ```
    */
   delete(chain: EvmAPI.TokenScanSupportedChain, options?: RequestOptions): APIPromise<void> {
@@ -91,7 +91,7 @@ export class TokenWebhooks extends APIResource {
    * @example
    * ```ts
    * const tokenWebhook = await client.tokenWebhooks.get(
-   *   'abstract',
+   *   'arbitrum',
    * );
    * ```
    */
