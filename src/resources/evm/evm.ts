@@ -526,7 +526,6 @@ export type TransactionScanSupportedChain =
   | 'sei'
   | 'soneium'
   | 'soneium-minato'
-  | 'telcoin'
   | 'tempo'
   | 'tempo-testnet'
   | 'tron'

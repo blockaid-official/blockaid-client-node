@@ -109,7 +109,6 @@ export namespace AddressReportParams {
         | 'sei'
         | 'soneium'
         | 'soneium-minato'
-        | 'telcoin'
         | 'tempo'
         | 'tempo-testnet'
         | 'tron'
