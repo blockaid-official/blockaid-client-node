@@ -119,7 +119,9 @@ export interface AddressReportParams {
     | 'mantle'
     | 'robinhood'
     | 'arc'
-    | 'flare';
+    | 'flare'
+    | '0g'
+    | 'elysium';
 
   /**
    * The domain related to this address.

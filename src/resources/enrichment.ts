@@ -71,7 +71,9 @@ export interface EnrichmentReportAddress {
     | 'mantle'
     | 'robinhood'
     | 'arc'
-    | 'flare';
+    | 'flare'
+    | '0g'
+    | 'elysium';
 }
 
 export interface EnrichmentReportAddresses {
