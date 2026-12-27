@@ -235,8 +235,6 @@ export namespace TransactionScanParams {
       | 'berachain'
       | 'ink-sepolia'
       | 'ink'
-      | 'abstract'
-      | 'abstract-testnet'
       | 'metacade'
       | 'metacade-testnet'
       | 'soneium'
@@ -260,7 +258,9 @@ export namespace TransactionScanParams {
       | 'mantle'
       | 'robinhood'
       | 'arc'
-      | 'flare';
+      | 'flare'
+      | '0g'
+      | 'elysium';
 
     /**
      * Destination address or identifier for the transaction
