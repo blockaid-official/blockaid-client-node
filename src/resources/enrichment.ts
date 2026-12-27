@@ -46,8 +46,6 @@ export interface EnrichmentReportAddress {
     | 'unknown'
     | 'ink-sepolia'
     | 'ink'
-    | 'abstract'
-    | 'abstract-testnet'
     | 'metacade'
     | 'metacade-testnet'
     | 'soneium'

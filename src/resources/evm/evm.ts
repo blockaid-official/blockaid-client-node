@@ -93,8 +93,6 @@ export interface AddressReportParams {
     | 'berachain-bartio'
     | 'ink'
     | 'ink-sepolia'
-    | 'abstract'
-    | 'abstract-testnet'
     | 'soneium'
     | 'unichain'
     | 'sei'
@@ -449,7 +447,6 @@ export namespace MetadataParam {
  * The chain name
  */
 export type TokenScanSupportedChain =
-  | 'abstract'
   | 'arbitrum'
   | 'arc'
   | 'avalanche'
@@ -457,6 +454,7 @@ export type TokenScanSupportedChain =
   | 'base-sepolia'
   | 'berachain'
   | 'bsc'
+  | 'elysium'
   | 'ethereum'
   | 'flare'
   | 'hedera'
@@ -489,8 +487,7 @@ export type TokenScanSupportedChain =
  * The chain name
  */
 export type TransactionScanSupportedChain =
-  | 'abstract'
-  | 'abstract-testnet'
+  | '0g'
   | 'apechain'
   | 'arbitrum'
   | 'arc'
@@ -500,6 +497,7 @@ export type TransactionScanSupportedChain =
   | 'base-sepolia'
   | 'berachain'
   | 'bsc'
+  | 'elysium'
   | 'ethereum'
   | 'ethereum-sepolia'
   | 'flare'

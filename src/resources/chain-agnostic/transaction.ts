@@ -235,8 +235,6 @@ export namespace TransactionScanParams {
       | 'berachain'
       | 'ink-sepolia'
       | 'ink'
-      | 'abstract'
-      | 'abstract-testnet'
       | 'metacade'
       | 'metacade-testnet'
       | 'soneium'
