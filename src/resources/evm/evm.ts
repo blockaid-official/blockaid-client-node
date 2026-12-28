@@ -119,7 +119,9 @@ export interface AddressReportParams {
     | 'mantle'
     | 'robinhood'
     | 'arc'
-    | 'flare';
+    | 'flare'
+    | '0g'
+    | 'elysium';
 
   /**
    * The domain related to this address.
@@ -454,6 +456,7 @@ export type TokenScanSupportedChain =
   | 'base-sepolia'
   | 'berachain'
   | 'bsc'
+  | 'elysium'
   | 'ethereum'
   | 'flare'
   | 'hedera'
@@ -486,6 +489,7 @@ export type TokenScanSupportedChain =
  * The chain name
  */
 export type TransactionScanSupportedChain =
+  | '0g'
   | 'apechain'
   | 'arbitrum'
   | 'arc'
@@ -495,6 +499,7 @@ export type TransactionScanSupportedChain =
   | 'base-sepolia'
   | 'berachain'
   | 'bsc'
+  | 'elysium'
   | 'ethereum'
   | 'ethereum-sepolia'
   | 'flare'

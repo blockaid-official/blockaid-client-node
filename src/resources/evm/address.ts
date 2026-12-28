@@ -70,6 +70,7 @@ export namespace AddressReportParams {
        * The chain name
        */
       chain:
+        | '0g'
         | 'apechain'
         | 'arbitrum'
         | 'arc'
@@ -79,6 +80,7 @@ export namespace AddressReportParams {
         | 'base-sepolia'
         | 'berachain'
         | 'bsc'
+        | 'elysium'
         | 'ethereum'
         | 'ethereum-sepolia'
         | 'flare'
