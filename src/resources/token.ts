@@ -34,8 +34,8 @@ export class Token extends APIResource {
 
 export interface FinancialStats {
   /**
-   * Percentage of token currently held by bundlers - wallets that bought in the
-   * exact same Solana slot, at any point in the token's life-cycle. Currently
+   * Percentage of token currently held by bundlers: wallets that bought in the same
+   * pool in the same second, at any point in the token's life-cycle. Currently
    * available for Solana only.
    */
   bundlers_holding_percentage?: number | null;
@@ -755,7 +755,8 @@ export namespace TokenScanResponse {
       | 'TOKEN_BACKDOOR'
       | 'CREATED_VIA_LAUNCHPAD'
       | 'COMPROMISED_TOKEN'
-      | 'LONG_FUND_TRAIL';
+      | 'LONG_FUND_TRAIL'
+      | 'METADATA_PROMPT_INJECTION';
 
     /**
      * Type of the feature
