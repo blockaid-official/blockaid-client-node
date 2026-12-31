@@ -46,8 +46,6 @@ export interface EnrichmentReportAddress {
     | 'unknown'
     | 'ink-sepolia'
     | 'ink'
-    | 'abstract'
-    | 'abstract-testnet'
     | 'metacade'
     | 'metacade-testnet'
     | 'soneium'
@@ -73,7 +71,9 @@ export interface EnrichmentReportAddress {
     | 'mantle'
     | 'robinhood'
     | 'arc'
-    | 'flare';
+    | 'flare'
+    | '0g'
+    | 'elysium';
 }
 
 export interface EnrichmentReportAddresses {
