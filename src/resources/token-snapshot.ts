@@ -668,7 +668,8 @@ export namespace TokenSnapshotDiffResponse {
         | 'CREATED_VIA_LAUNCHPAD'
         | 'COMPROMISED_TOKEN'
         | 'LONG_FUND_TRAIL'
-        | 'METADATA_PROMPT_INJECTION';
+        | 'METADATA_PROMPT_INJECTION'
+        | 'RWA_TOKEN';
 
       /**
        * Type of the feature
@@ -1308,7 +1309,8 @@ export namespace TokenSnapshotFullResponse {
         | 'CREATED_VIA_LAUNCHPAD'
         | 'COMPROMISED_TOKEN'
         | 'LONG_FUND_TRAIL'
-        | 'METADATA_PROMPT_INJECTION';
+        | 'METADATA_PROMPT_INJECTION'
+        | 'RWA_TOKEN';
 
       /**
        * Type of the feature
